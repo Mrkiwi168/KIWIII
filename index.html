@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Tacos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="icon" sizes="192x192" href="imag/favicon mytacos.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+NO:wght@100..400&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAV -->
+     
+     <nav class="navbar2">
+        <ul>
+            <li><a href="#place">🍴SUR PLACE</a></li>
+            <li><a href="#emporte">🛍️À EMPORTE</a></li>
+            <li><a href="#livraison">🛵LIVRAISON</a></li>
+        </ul>
+    </nav>
+
+    <nav class="navbar">
+        <div class="menu-toggle" id="menu-toggle">☰</div>
+        <h1><img src="imag/favicon mytacos.png" alt=""><span>My</span>Tacos</h1>
+        <ul>
+            <li><a href="#home">Accueil</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#panier">Panier</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h2>Tacos d'exceptions, pour toute les générations</h2>
+            <p>Fait maison avec les meilleurs ingrédients.</p>
+            <button id="btnCommander">Commander maintenant</button>
+        </div>
+    </header>
+
+    <!-- MENU -->
+    <section id="menu" class="menu">
+        <h2>Notre Menu</h2>
+        <div class="cards">
+
+            <div class="card" data-nom="FORESTIER" data-prix="11">
+                <img src="imag/forestier.jpeg" alt="FORESTIER">
+                <h3>Le FORESTIER</h3>
+                <p>Simple, efficace, délicieux.</p>
+                <span class="price">11 €</span>
+                <button class="btn-add">Ajouter</button>
+            </div>
+
+            <div class="card" data-nom="MONTAGNARD" data-prix="11,50">
+                <img src="imag/montagnard.jpeg" alt="MONTAGNARD">
+                <h3>Le MONTAGNARD</h3>
+                <p>Le fromage coulant irresistible.</p>
+                <span class="price">11,50 €</span>
+                <button class="btn-add">Ajouter</button>
+            </div>
+
+            <div class="card" data-nom="Box" data-prix="10">
+                <img src="imag/labox.jpeg" alt="labox">
+                <h3>La Box du peuple</h3>
+                <p>La box pour les plus gourmands.</p>
+                <span class="price">10 €</span>
+                <button class="btn-add">Ajouter</button>
+            </div>
+
+             <div class="card" data-nom="SIMPLE" data-prix="9">
+                <img src="imag/tacossimple.jpeg" alt="SIMPLE">
+                <h3>Le Simple</h3>
+                <p>Simple, personnalisé, savoureux.</p>
+                <span class="price">9 €</span>
+                <button class="btn-add">Ajouter</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PANIER -->
+    <section id="panier" class="panier">
+        <h2>🛒 Panier</h2>
+        <ul id="listePanier"></ul>
+        <p id="total">Total : 0 €</p>
+        <button id="btnVider">Vider le panier</button>
+        
+    </section>
+
+
+    <!-- PIED DE PAGE -->
+     <footer>
+        <p>© 2025 My Tacos. Tous droits réservés.</p>
+        <div>
+           <p>Tu peux aussi nous suire sur nos réseau !</p>
+            <a  target="_blank" href="https://www.facebook.com/people/Mytacos14/61575748586342/#"><img src="imag/icons8-facebook-nouveau-50.png" alt="lofo fb"></a>
+            <a href="https://www.instagram.com/mytacos14/" target="_blank"><img src="imag/icons8-instagram-50.png" alt="lofo insta"></a>
+            <a href="https://www.snapchat.com/@mytacos14" target="_blank"><img src="imag/icons8-snapchat-50.png" alt="lofo snap"></a>
+        </div>
+     </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
